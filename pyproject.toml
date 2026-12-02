@@ -1,0 +1,13 @@
+[project]
+name = "polite-scraper"
+version = "1.0.0"
+description = "Books to Scrape practice scraper"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "beautifulsoup4>=4.12", "pydantic>=2.6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
